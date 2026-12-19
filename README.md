@@ -4,7 +4,6 @@ A training project for managing complaints against telecom providers, from submi
 
 [**Open the live demo**](https://keroatic.github.io/complaints-system-supabase/)
 
-\<div dir="rtl"\>
 
 ## نظام شكاوى المستفيدين
 
