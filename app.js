@@ -378,7 +378,6 @@ function startLogin(form) {
   }
 
   if (login.method === 'sms') {
-    contact = contact.replace(/[\s-]/g, '').replace(/^(\+|00)966/, '0');
     if (!/^05\d{8}$/.test(contact)) {
       stop('اكتب رقم جوال من 10 أرقام يبدأ بـ05.');
     }
@@ -643,7 +642,7 @@ function loginFormHtml() {
       'تحقق افتراضي. اكتب أي 10 أرقام تبدأ بـ1 للمواطن أو 2 للمقيم، ولا تكتب رقمك الحقيقي. لا يُحفظ الرقم.');
   } else if (login.method === 'sms') {
     fields = nameField + fieldHtml('to', 'رقم الجوال',
-      '<input id="to" name="to" inputmode="tel" maxlength="14" autocomplete="off">',
+      '<input id="to" name="to" inputmode="numeric" maxlength="10" autocomplete="off">',
       'مثال: 0500000000. لن تُرسل رسالة فعلية.') + kindField;
   } else {
     fields = nameField + fieldHtml('to', 'البريد الإلكتروني',
