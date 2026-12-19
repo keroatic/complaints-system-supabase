@@ -75,4 +75,3 @@ A training project for managing complaints against telecom providers, from submi
 | GitHub Pages | استضافة النظام |
 | Claude | المساعدة في كتابة الكود والوثائق وتشغيل الاختبارات |
 
-\</div\>
