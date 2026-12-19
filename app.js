@@ -235,16 +235,16 @@ function formatDate(time) {
 }
 
 // صيغة العدد الصحيحة بالعربي
-function daysText(days) {
+function daysText(days, isLateText = false) {
   if (days === 1) return 'يوم عمل';
-  if (days === 2) return 'يوما عمل';
+  if (days === 2) return isLateText ? 'يومي عمل' : 'يوما عمل';
   if (days <= 10) return days + ' أيام عمل';
   return days + ' يوم عمل';
 }
 
 function deadlineText(dueTime) {
   const days = getDaysLeft(dueTime);
-  if (days < 0) return `<span class="late">متأخرة ${daysText(-days)}</span>`;
+  if (days < 0) return `<span class="late">متأخرة ${daysText(-days, true)}</span>`;
   if (days === 0) return 'تنتهي المهلة اليوم';
   return 'باقي ' + daysText(days);
 }
